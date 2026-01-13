@@ -1,0 +1,8 @@
+[wrap-file]
+directory = inja-3.5.0
+source_url = https://github.com/pantor/inja/archive/refs/tags/v3.5.0.tar.gz
+source_filename = inja-3.5.0.tar.gz
+source_hash = a5f0266673c59028eab6ceeddd8b862c70abfeb32fb7a5387c16bf46f3269ab2
+
+[provide]
+dependency_names = inja
